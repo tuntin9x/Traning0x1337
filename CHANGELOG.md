@@ -1,5 +1,11 @@
 # Lịch sử thay đổi
 
+## V5.2 · Ấn bản cộng đồng
+
+- Bổ sung chuyên đề mã nguồn mở, sáu bài thực hành và bảng tính hiệu suất ở Chương 21.
+- Dùng phông sans-serif hệ thống, thêm bốn cỡ chữ và điều chỉnh giãn dòng cho màn hình nhỏ.
+- Giữ bản V5.1 trong thư mục archives.
+
 ## V5.1 · Bản dự thảo 1.5
 
 - Đặt ebook tại `index.html` để đọc trực tiếp trên GitHub Pages.
