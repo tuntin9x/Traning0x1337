@@ -19,3 +19,10 @@ Mở mục lục để chọn cỡ chữ từ 16 đến 22 px. Trình duyệt gh
 Khi góp ý qua Issues, vui lòng ghi số chương, mục và nội dung cần sửa. Không đính kèm dữ liệu khách hàng, thông tin đăng nhập hoặc nhật ký chưa ẩn danh.
 
 Xem [thông tin về quyền sử dụng](LICENSE).
+
+
+## Sổ tay Công dân số với AI
+
+[Đọc sổ tay](https://tuntin9x.github.io/Traning0x1337/so-tay-cong-dan-so-voi-ai.html) · [Thông tin bản quyền](https://tuntin9x.github.io/Traning0x1337/so-tay-cong-dan-so-voi-ai.html#ban-quyen)
+
+8 chương, 17 bài học và 3 phụ lục. Chọn **Tải HTML ngoại tuyến** trên thẻ sách trong thư viện để lưu bản đọc độc lập.
