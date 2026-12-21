@@ -2,11 +2,13 @@
 
 VIONEX • Tài liệu tiếng Việt về ứng dụng AI trong bảo mật, quản trị dữ liệu và báo cáo kỹ thuật.
 
-**[Đọc ebook trực tuyến](https://tuntin9x.github.io/Traning0x1337/)** · [Bản lưu V5.1](archives/VIONEX_AI_Powered_Pentest_EbookV5.1.html) · [Lịch sử thay đổi](CHANGELOG.md)
+**[Thư viện Cybersecurity](https://tuntin9x.github.io/Traning0x1337/)** · [Bản lưu V5.1](archives/VIONEX_AI_Powered_Pentest_EbookV5.1.html) · [Lịch sử thay đổi](CHANGELOG.md)
 
 ## Đọc ngoại tuyến
 
-Mở [index.html](index.html) trên GitHub, chọn **Download raw file** rồi mở tệp đã tải bằng trình duyệt. Sách gói gọn trong một tệp HTML. Bật JavaScript để tìm kiếm, chuyển giao diện và lưu tiến độ checklist trên thiết bị.
+Mở [bản HTML độc lập](archives/VIONEX_Ebook_V5.2.html) trên GitHub, chọn **Download raw file** rồi mở tệp đã tải bằng trình duyệt. Sách gói gọn trong một tệp HTML. Bật JavaScript để tìm kiếm, chuyển giao diện và lưu tiến độ checklist trên thiết bị.
+
+[Đọc trực tiếp ebook VIONEX](https://tuntin9x.github.io/Traning0x1337/ebook.html)
 
 ## V5.2 · Ấn bản cộng đồng
 
