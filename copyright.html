@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Tra cứu mã xuất bản và kiểm chứng tính toàn vẹn ebook VIONEX."><title>Kiểm chứng bản quyền · VIONEX</title><style>
+:root{color-scheme:light dark;--bg:#f5f8fa;--panel:#fff;--ink:#10293a;--muted:#526573;--line:#d6e1e7;--accent:#006c81;--good:#176a43;--warn:#9a5700;--bad:#b32637}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--accent)}header{background:var(--panel);border-bottom:1px solid var(--line)}header div{max-width:1030px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}header img{width:134px;height:auto;display:block}main{max-width:1030px;padding:35px 24px;margin:auto}h1{font-size:clamp(28px,4vw,44px);line-height:1.18;margin:10px 0}h2{font-size:21px;margin:0 0 10px}p{margin:8px 0 16px}.muted{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin:20px 0}#records{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.record{border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}.record.selected{outline:2px solid var(--accent)}code{overflow-wrap:anywhere;font-size:13px}label{display:block;font-weight:600;margin:14px 0 5px}input[type=file],select,button{font:inherit;max-width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}button{background:var(--accent);color:white;cursor:pointer;font-weight:600}button:disabled{opacity:.5;cursor:not-allowed}.status{border-left:4px solid var(--line);padding:8px 14px;margin:12px 0}.good{border-color:var(--good);color:var(--good)}.warn{border-color:var(--warn);color:var(--warn)}.bad{border-color:var(--bad);color:var(--bad)}footer{border-top:1px solid var(--line);max-width:1030px;margin:auto;padding:20px 24px}.links{display:flex;gap:16px;flex-wrap:wrap}@media(prefers-color-scheme:dark){:root{--bg:#101b22;--panel:#182a34;--ink:#e6f1f4;--muted:#b0c5cd;--line:#36515d;--accent:#74d2e5;--good:#8ae2ac;--warn:#ffce83;--bad:#ffa3ad}header img{background:white;padding:5px;border-radius:6px}button{color:#10293a}}@media(max-width:560px){main{padding:22px 14px}.panel{padding:16px}header div{padding:12px 14px;gap:15px}}
+</style></head><body><header><div><a href="index.html"><img src="vionex.webp" alt="VIONEX"></a><a href="index.html">Thư viện</a><a href="https://vionex.ai.vn/">VIONEX</a></div></header><main>
+<p class="muted">VIONEX Digital Copyright &amp; Content Authenticity</p><h1>Kiểm chứng bản quyền ebook</h1><p class="muted">Đối chiếu mã xuất bản, SHA-256 và chữ ký Ed25519. Tệp được kiểm tra ngay trên thiết bị, không tải lên máy chủ.</p>
+<section class="panel"><h2>Danh mục ấn bản</h2><p id="registry-status" class="status" role="status">Đang tải danh mục…</p><div id="records"></div></section>
+<section class="panel"><h2>Kiểm tra tệp HTML đã tải</h2><label for="pick">Ấn bản</label><select id="pick" disabled></select><label for="file">Chọn tệp HTML</label><input type="file" id="file" accept=".html,.htm,text/html"><p><button id="check" disabled>Kiểm chứng SHA-256</button></p><p class="status" id="result" role="status" aria-live="polite">Chưa chọn tệp.</p><p class="muted">Tệp in PDF, nội dung sao chép hoặc HTML được lưu lại qua trình duyệt có thể khác byte; hãy tải tệp HTML gốc. Chỉ chữ ký hợp lệ mới xác thực nguồn danh mục.</p></section>
+<section class="panel"><h2>Chủ sở hữu và quyền sử dụng</h2><p><strong>Công ty Cổ phần Công nghệ VIONEX</strong><br>Tác giả: Trần Quang Linh (tuntin9x).</p><p>Phần nội dung nguyên gốc mà VIONEX có quyền cấp phép được phát hành theo <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Được chia sẻ bản không sửa đổi, phi thương mại, ghi công và dẫn giấy phép. Quyền của bên thứ ba, thương hiệu và mã nguồn có giấy phép riêng không bị thay đổi. Không áp đặt hạn chế kỹ thuật lên các quyền được giấy phép cho phép.</p><p>Kiểm chứng mật mã chứng minh tính toàn vẹn và xác thực danh mục theo khóa đã công bố; không thay thế chứng nhận đăng ký quyền tác giả.</p></section>
+<section class="panel"><h2>Dữ liệu kiểm chứng</h2><p>SHA-256 của khóa công khai (DER/SPKI): <code id="fingerprint">8f1f7b689be6994272484ef3756e60c0631df0d6b2ae2b3bf164104118ff153c</code></p><div class="links"><a href="copyright/public-key.pem" download>Khóa công khai</a><a href="copyright/registry.json" download>Danh mục JSON</a><a href="https://github.com/tuntin9x/Traning0x1337/tree/main/copyright">Mã nguồn kiểm chứng</a></div><p class="muted">Đối chiếu dấu vân tay khóa với bản công bố độc lập của VIONEX. Dấu thời gian OpenTimestamps chỉ được ghi nhận sau khi có chứng cứ đã kiểm tra.</p></section>
+</main><footer>© 2026 Công ty Cổ phần Công nghệ VIONEX · <a href="index.html">Về thư viện</a></footer><script>
+"use strict";
+const KEY="MCowBQYDK2VwAyEAWqscxL7Cw5WXr7UM/tPXpO659HHkYvcd2patWiGA2js=";
+const $=id=>document.getElementById(id), status=$("registry-status"), result=$("result"), pick=$("pick"), file=$("file"), check=$("check");
+const allowed={"VNX-BOOK-2026-0001":"ebook.html","VNX-BOOK-2026-0002":"so-tay-cong-dan-so-voi-ai.html"};
+let docs=[], trust="pending";
+const hex=buffer=>Array.from(new Uint8Array(buffer),b=>b.toString(16).padStart(2,"0")).join("");
+const statusText=(el,msg,type)=>{el.textContent=msg;el.className="status "+type};
+function ready(){check.disabled=!file.files.length||!pick.value||trust==="invalid"}
+file.addEventListener("change",()=>{statusText(result,"Sẵn sàng kiểm tra.","");ready()});
+pick.addEventListener("change",()=>{statusText(result,"Chọn tệp để kiểm tra.","");ready()});
+async function init(){
+ if(!globalThis.crypto?.subtle)throw Error("Web Crypto cần HTTPS hoặc localhost.");
+ const res=await fetch("copyright/registry.json",{cache:"no-store"});if(!res.ok)throw Error("Không tải được danh mục.");
+ const bytes=await res.arrayBuffer(), registry=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(bytes));
+ if(registry.schema!==1||!Array.isArray(registry.books)||registry.books.length!==2)throw Error("Danh mục không đúng cấu trúc.");
+ const validated=new Set();
+ for(const d of registry.books){if(!Object.hasOwn(allowed,d.id)||allowed[d.id]!==d.file||validated.has(d.id)||!/^[0-9a-f]{64}$/.test(d.sha256)||!Number.isSafeInteger(d.bytes)||d.bytes<1||typeof d.title!=="string"||typeof d.version!=="string")throw Error("Bản ghi không hợp lệ.");validated.add(d.id)}
+ let sig;
+ try{sig=await fetch("copyright/registry.sig",{cache:"no-store"});}catch{throw Error("Không thể tải chữ ký.");}
+ if(sig.status===404){trust="pending";statusText(status,"Danh mục SHA-256 đã công bố · chưa có chữ ký Ed25519. Chưa xác thực nguồn.","warn")}
+ else if(!sig.ok){throw Error("Không thể tải chữ ký.")}
+ else{
+  const raw=await sig.arrayBuffer();if(raw.byteLength!==64)throw Error("Chữ ký không đúng định dạng.");
+  try{const key=await crypto.subtle.importKey("spki",Uint8Array.from(atob(KEY),s=>s.charCodeAt(0)),{name:"Ed25519"},false,["verify"]);if(!await crypto.subtle.verify("Ed25519",key,raw,bytes))throw Error("Chữ ký sai.");trust="signed";statusText(status,"Danh mục có chữ ký Ed25519 hợp lệ theo khóa VIONEX đã ghim.","good")}catch(e){throw Error("Không xác minh được chữ ký Ed25519: "+e.message)}
+ }
+ docs=registry.books;
+ const wanted=new URLSearchParams(location.search).get("id");
+ for(const d of docs){
+  const box=document.createElement("article");box.className="record"+(wanted===d.id?" selected":"");
+  const title=document.createElement("h3");title.textContent=d.title;
+  const meta=document.createElement("p");meta.textContent=d.id+" · "+d.version;
+  const h=document.createElement("code");h.textContent=d.sha256;
+  const links=document.createElement("p");const link=document.createElement("a");link.href=d.file;link.download="";link.textContent="Tải HTML gốc";links.append(link);
+  box.append(title,meta,h,links);$("records").append(box);
+  const item=document.createElement("option");item.value=d.id;item.textContent=d.title+" — "+d.version;pick.append(item);
+ }
+ if(Object.hasOwn(allowed,wanted))pick.value=wanted;
+ pick.disabled=false;ready();
+}
+check.addEventListener("click",async()=>{
+ const d=docs.find(d=>d.id===pick.value), f=file.files[0], initial=trust;if(!d||!f||initial==="invalid")return;
+ check.disabled=true;
+ try{if(f.size!==d.bytes){statusText(result,"Không khớp kích thước của ấn bản đã công bố.","bad");return}
+ const sha=hex(await crypto.subtle.digest("SHA-256",await f.arrayBuffer()));
+ if(sha!==d.sha256){statusText(result,"SHA-256 không khớp. Đây có thể là tệp khác hoặc đã thay đổi.","bad");return}
+ statusText(result,initial==="signed"?"SHA-256 khớp và chữ ký danh mục VIONEX hợp lệ.":"SHA-256 khớp danh mục công bố, nhưng chữ ký vẫn chưa có; chưa xác thực nguồn.",initial==="signed"?"good":"warn");
+ }catch{statusText(result,"Không thể đọc hoặc tính hash của tệp.","bad")}finally{ready()}
+});
+init().catch(e=>{trust="invalid";statusText(status,e.message,"bad");ready()});
+</script></body></html>

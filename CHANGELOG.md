@@ -16,3 +16,8 @@
 
 - Bổ sung tình huống báo cáo ở mục 20.7 và bảng giải thích CVSS.
 - Cho phép xóa phần tô sáng bằng phím Escape.
+
+## 2026-12-22 — VIONEX Digital Copyright
+
+- Bổ sung mã ấn bản, metadata quyền tác giả, danh mục SHA-256, trang kiểm chứng và quy trình ký Ed25519. Không thay đổi nội dung chuyên môn hoặc bookmark của hai ebook.
+- Chữ ký và chứng cứ OpenTimestamps chỉ được xác nhận khi có dữ liệu hợp lệ tương ứng.

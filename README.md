@@ -26,3 +26,7 @@ Xem [thông tin về quyền sử dụng](LICENSE).
 [Đọc sổ tay](https://tuntin9x.github.io/Traning0x1337/so-tay-cong-dan-so-voi-ai.html) · [Thông tin bản quyền](https://tuntin9x.github.io/Traning0x1337/so-tay-cong-dan-so-voi-ai.html#ban-quyen)
 
 8 chương, 17 bài học và 3 phụ lục. Chọn **Tải HTML ngoại tuyến** trên thẻ sách trong thư viện để lưu bản đọc độc lập.
+
+## Kiểm chứng bản quyền số VIONEX
+
+[Tra cứu mã ấn bản và kiểm tra SHA-256/Ed25519](https://tuntin9x.github.io/Traning0x1337/copyright.html) · [Danh mục](copyright/registry.json) · [Hướng dẫn ký và kiểm tra](copyright/README.md). Chỉ phần nội dung thuộc quyền cấp phép của VIONEX được áp dụng CC BY-NC-ND 4.0.

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "publisher": "Công ty Cổ phần Công nghệ VIONEX",
+  "author": "Trần Quang Linh (tuntin9x)",
+  "hash_algorithm": "SHA-256",
+  "signature_algorithm": "Ed25519",
+  "public_key_sha256_spki": "8f1f7b689be6994272484ef3756e60c0631df0d6b2ae2b3bf164104118ff153c",
+  "books": [
+    {
+      "id": "VNX-BOOK-2026-0001",
+      "title": "Ứng dụng AI trong kiểm thử xâm nhập",
+      "version": "V5.2 · ấn bản cộng đồng",
+      "file": "ebook.html",
+      "bytes": 388516,
+      "sha256": "a3efb35fffbf91c1b9af41ed33e9765e099ee608397cb702e1ba2f5643a140e4"
+    },
+    {
+      "id": "VNX-BOOK-2026-0002",
+      "title": "Sổ tay Công dân số với AI",
+      "version": "1.0 · ấn bản cộng đồng",
+      "file": "so-tay-cong-dan-so-voi-ai.html",
+      "bytes": 348009,
+      "sha256": "0503db28e50af6303bef21d5ab256563a69c3812d28e6aafe90c85ddaf29bd67"
+    }
+  ]
+}
